@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-iPv/OLvmxIoXABDz714y6cXTjphuEiA2SR0QjFryDuo='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; frame-src 'self' about:; base-uri 'none'; form-action 'none'; object-src 'none'; font-src data:">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<title>NES staff sign-in · New English School Kuwait</title>
+<link rel="icon" href="./crest.png" type="image/png">
+<link rel="stylesheet" href="./portal.css">
+<script type="module" src="./login.js"></script>
+</head>
+<body>
+<header id="header"><div class="brand"><img src="./crest.png" width="40" height="53" alt=""><span>New English School<small>Kuwait</small></span></div></header>
+<main id="entrance">
+  <section class="card" aria-labelledby="title">
+    <p class="eyebrow">Staff markbook workshop</p>
+    <h1 id="title">Staff sign-in</h1>
+    <p>Use your workshop username and password.</p>
+    <noscript><p role="alert">Enable JavaScript in this browser to unlock the workshop.</p></noscript>
+    <form id="login" autocomplete="on">
+      <label for="user">Workshop username</label>
+      <input id="user" type="text" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="64" required>
+      <label for="password">Workshop password</label>
+      <input id="password" type="password" autocomplete="current-password" maxlength="256" required>
+      <button class="primary" id="unlock" type="submit" disabled>Sign in</button>
+      <p role="status" aria-live="polite" id="status"></p>
+    </form>
+    <section class="privacy" aria-label="About the examples"><h2>Practice data only</h2><p>All pupil marks, predictions and pupil scenarios are fictional. The workshop contains no real pupil records. Please use invented examples when trying the tools.</p><details><summary>How pupil privacy is protected</summary><p>Using fictional examples supports data minimisation under the UK GDPR and reflects the privacy-by-design approach in Kuwait’s CITRA Data Privacy Protection Regulation. GitHub may process technical information when it hosts this page.</p><p><a href="https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/" target="_blank" rel="noopener noreferrer">UK ICO guidance</a> · <a href="https://www.citra.gov.kw/sites/ar/Documents/DataPrivacyProtectionRegulation.pdf" target="_blank" rel="noopener noreferrer">Kuwait CITRA regulation (Arabic PDF)</a></p></details></section>
+  </section>
+</main>
+<section id="session" aria-label="Unlocked staff workshop" hidden>
+  <div class="sessionbar"><span>NES staff workshop</span><button id="lock" type="button">Sign out</button></div>
+  <div id="surface"></div>
+</section>
+</body></html>
